@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+#escena{
+    background-image: url('/img/bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    width: 100vw;
+    height: 100vh;
+    position:relative;
+}
+#pj{
+    position: absolute;
+    top:110px;
+    left: 120px;
+    width: 200px;
+    height: 200px;
+}
+#barril1{
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    top: 515px;
+    left: 1230px;
+}
+#barril2{
+    position: absolute;
+    width: 160px;
+    height: 160px;
+    top: 530px;
+    left:180px;
+    transform: rotate(-20deg);
+}
