@@ -28,7 +28,7 @@
 #barril2{
     position: absolute;
     width: 160px;
-    height: 160px;
+    height: 150px;
     top: 530px;
     left:180px;
     transform: rotate(-20deg);
